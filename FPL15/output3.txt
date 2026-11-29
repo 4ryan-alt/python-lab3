@@ -1,0 +1,4 @@
+Squares: [9]
+Even Numbers: []
+Sorted by Absolute: [3]
+Generated Multiples of 3: [3]

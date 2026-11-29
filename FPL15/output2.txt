@@ -1,0 +1,4 @@
+Squares: [1, 16, 4, 64]
+Even Numbers: [4, 2, 8]
+Sorted by Absolute: [1, 2, 4, 8]
+Generated Multiples of 3: [3, 6, 9]

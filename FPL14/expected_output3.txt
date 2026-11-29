@@ -1,0 +1,3 @@
+Name: Kabir
+Type: Faculty
+Net Salary: 51000.60

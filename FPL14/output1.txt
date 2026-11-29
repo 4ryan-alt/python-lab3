@@ -1,0 +1,3 @@
+Name: Asha
+Type: Faculty
+Net Salary: 60000.00

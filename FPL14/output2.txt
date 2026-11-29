@@ -1,0 +1,3 @@
+Name: Rohan
+Type: Staff
+Net Salary: 33000.00

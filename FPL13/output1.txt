@@ -1,0 +1,4 @@
+Name: Asha
+Roll: CSE101
+Average: 80.00
+Result: Pass

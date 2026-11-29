@@ -1,0 +1,4 @@
+Name: Ravi
+Roll: R12
+Average: 63.00
+Result: Fail

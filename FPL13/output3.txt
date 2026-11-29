@@ -1,0 +1,4 @@
+Name: Meera
+Roll: M7
+Average: 40.00
+Result: Pass

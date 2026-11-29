@@ -1,0 +1,4 @@
+Sold: 5, Stock: 0
+Stock: 10
+Sold: 10, Stock: 0
+Final Stock: 0

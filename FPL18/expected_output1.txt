@@ -1,0 +1,5 @@
+Sold: 3, Stock: 7
+Stock: 12
+Insufficient Stock
+Sold: 4, Stock: 8
+Final Stock: 8

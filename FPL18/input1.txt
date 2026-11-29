@@ -1,0 +1,6 @@
+10
+4
+SELL 3
+ADD 5
+SELL 20
+SELL 4
